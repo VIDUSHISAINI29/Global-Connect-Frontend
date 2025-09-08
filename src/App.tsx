@@ -7,9 +7,10 @@ import { Toaster } from "./components/ui/sonner";
 import { useAppSelector } from "./hooks/redux";
 
 function AppContent() {
-  const { isAuthenticated } = useAppSelector(
-    (state) => state.auth,
-  );
+  // const { isAuthenticated } = useAppSelector(
+  //   (state) => state.auth,
+  // );
+  const isAuthenticated = true; // Temporarily hardcoded to true for development
 
   return (
     <div className="font-sans min-h-screen bg-background">
